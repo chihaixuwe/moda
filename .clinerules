@@ -1,0 +1,13 @@
+# AI 华人服装批发 SaaS ERP - 开发规范与记忆机制
+
+## 技术栈固定
+- 前端：Node.js / JavaScript (Vue.js SPA 架构, 状态管理使用 Pinia, 统一封装 API, 禁用自定义重复 UI 组件)
+- 后端：Laravel 12 / PHP 8.2+
+- 数据库：MySQL
+- 架构：SaaS 多租户
+
+## 禁止重复造轮子原则（严格执行）
+1. 所有 AI 部门统一使用 DataEngine 获取数据，禁止直接重复查询数据库。
+2. 所有 AI 记忆统一使用 MemoryEngine，禁止重复实现记忆逻辑。
+3. 所有 AI Manager 继承 BaseAIManager，保持接口一致性。
+4. 禁止新增无意义的菜单和传统 ERP 功能。
